@@ -107,7 +107,7 @@ class ManifestTests(unittest.TestCase):
         self.assertEqual(plugin["name"], REPO_NAME)
         self.assertEqual(plugin["source"], "./")
         self.assertEqual(plugin["category"], "development")
-        self.assertEqual(plugin["homepage"], f"https://github.com/vivekbhange-hub/{REPO_NAME}")
+        self.assertEqual(plugin["homepage"], f"https://github.com/vivekbhange/{REPO_NAME}")
 
     def test_plugin(self):
         data = self.load("plugin.json")
@@ -118,7 +118,7 @@ class ManifestTests(unittest.TestCase):
         self.assertIn("claude-code", data["keywords"])
         self.assertIn("claude-skills", data["keywords"])
         self.assertTrue(6 <= len(data["keywords"]) <= 10)
-        self.assertEqual(data["repository"], f"https://github.com/vivekbhange-hub/{REPO_NAME}")
+        self.assertEqual(data["repository"], f"https://github.com/vivekbhange/{REPO_NAME}")
 
 
 class DocsTests(unittest.TestCase):
@@ -130,7 +130,7 @@ class DocsTests(unittest.TestCase):
         for agent in (REPO / "agents").glob("*.md"):
             with self.subTest(agent=agent.stem):
                 self.assertIn(agent.stem, readme)
-        self.assertIn(f"/plugin marketplace add vivekbhange-hub/{REPO_NAME}", readme)
+        self.assertIn(f"/plugin marketplace add vivekbhange/{REPO_NAME}", readme)
 
     def test_license(self):
         text = (REPO / "LICENSE").read_text(encoding="utf-8")

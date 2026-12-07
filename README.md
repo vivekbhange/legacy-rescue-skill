@@ -59,7 +59,7 @@ Python 3.9+, standard library only, no network, deterministic. Each has `--help`
 From Claude Code:
 
 ```
-/plugin marketplace add vivekbhange-hub/legacy-rescue-skill
+/plugin marketplace add vivekbhange/legacy-rescue-skill
 /plugin install legacy-rescue-skill@legacy-rescue-skill
 ```
 
